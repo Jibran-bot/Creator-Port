@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CreatorPort — Influencer Portfolio</title>
+  <meta name="description" content="A clean landing page for an influencer portfolio service." />
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Smooth gradient blobs for vector-like accents */
+    .blob {
+      filter: blur(40px);
+      opacity: .7;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-white to-gray-50 text-gray-900 antialiased">
+  <!-- Top bar -->
+  <header class="sticky top-0 z-40 border-b bg-white/70 backdrop-blur">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex h-16 items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-semibold">
+        <span class="inline-flex h-5 w-5 items-center justify-center rounded bg-gray-900 text-white text-[10px]">CP</span>
+        CreatorPort
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#why" class="hover:opacity-80">Why</a>
+        <a href="#highlight" class="hover:opacity-80">Highlights</a>
+        <a href="#included" class="hover:opacity-80">Included</a>
+        <a href="#how" class="hover:opacity-80">How It Works</a>
+        <a href="#faq" class="hover:opacity-80">FAQ</a>
+        <a href="#contact" class="hover:opacity-80">Contact</a>
+      </nav>
+      <a href="#contact" class="inline-flex items-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold shadow-sm bg-black text-white">
+        Create My Portfolio
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Decorative vector blobs -->
+  <div class="pointer-events-none fixed inset-0 -z-10">
+    <div class="absolute right-[-10%] top-[-20%] h-64 w-64 rounded-full bg-fuchsia-200 blob"></div>
+    <div class="absolute bottom-[-10%] left-[-10%] h-72 w-72 rounded-full bg-cyan-200 blob"></div>
+  </div>
+
+  <!-- Hero -->
+  <section id="hero" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid items-center gap-10 md:grid-cols-2">
+      <div>
+        <span class="inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-medium backdrop-blur">
+          <!-- Sparkles icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.5 4.5L18 8l-4.5 1.5L12 14l-1.5-4.5L6 8l4.5-1.5L12 2zM5 15l.9 2.6L8.5 18l-2.6.9L5 21.5l-.9-2.6L1.5 18l2.6-.9L5 15zm14 0l.9 2.6L22.5 18l-2.6.9L19 21.5l-.9-2.6L15.5 18l2.6-.9L19 15z"/></svg>
+          The Portfolio Every Influencer Deserves
+        </span>
+        <h1 class="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
+          Showcase your influence with a stunning, all‑in‑one portfolio
+        </h1>
+        <p class="mt-4 text-base text-gray-600">
+          Connect every platform you’re on and make it effortless for brands to understand your reach, engagement, and past collaborations.
+        </p>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <a href="#contact" class="inline-flex items-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold shadow-sm bg-black text-white">
+            Create My Portfolio
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#demo" class="inline-flex items-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold shadow-sm bg-white border">
+            See Demo
+          </a>
+        </div>
+
+        <!-- follower tiers -->
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <span class="rounded-full border bg-white px-4 py-2 text-sm font-medium shadow-sm">10K</span>
+          <span class="rounded-full border bg-white px-4 py-2 text-sm font-medium shadow-sm">20K</span>
+          <span class="rounded-full border bg-white px-4 py-2 text-sm font-medium shadow-sm">50K</span>
+          <span class="rounded-full border bg-white px-4 py-2 text-sm font-medium shadow-sm">100K</span>
+          <span class="rounded-full border bg-white px-4 py-2 text-sm font-medium shadow-sm">150K</span>
+          <span class="rounded-full border bg-white px-4 py-2 text-sm font-medium shadow-sm">200K</span>
+          <span class="rounded-full border bg-white px-4 py-2 text-sm font-medium shadow-sm">350K</span>
+          <span class="rounded-full border bg-white px-4 py-2 text-sm font-medium shadow-sm">500K</span>
+        </div>
+        <p class="mt-2 text-xs text-gray-500">
+          Support for creators in Pakistan and worldwide (pricing available in PKR, GBP, USD).
+        </p>
+      </div>
+
+      <!-- Influencer hero card -->
+      <div class="relative">
+        <div class="absolute -left-6 -top-6 h-24 w-24 rounded-2xl bg-white/70 backdrop-blur border grid place-content-center shadow-sm">
+          <!-- Trophy icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 21h8M12 17a6 6 0 006-6V5H6v6a6 6 0 006 6zM18 5h2a2 2 0 012 2 4 4 0 01-4 4M6 5H4a2 2 0 00-2 2 4 4 0 004 4"/>
+          </svg>
+        </div>
+        <div class="rounded-3xl border bg-white/70 p-3 shadow-lg backdrop-blur">
+          <div class="aspect-[4/5] w-full overflow-hidden rounded-2xl bg-gradient-to-br from-gray-100 to-white grid place-items-center">
+            <div class="text-center p-8">
+              <div class="mx-auto mb-4 h-24 w-24 rounded-full bg-gray-200"></div>
+              <p class="font-semibold">Your Name</p>
+              <p class="text-xs text-gray-500">@handle • Lifestyle & Travel</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-3 p-3">
+            <div class="rounded-2xl border p-4 shadow-sm bg-white/60">
+              <div class="text-sm text-gray-600">Engagement</div>
+              <div class="mt-2 text-2xl font-bold">80.78%</div>
+            </div>
+            <div class="rounded-2xl border p-4 shadow-sm bg-white/60">
+              <div class="text-sm text-gray-600">Reach</div>
+              <div class="mt-2 text-2xl font-bold">77.65%</div>
+            </div>
+            <div class="rounded-2xl border p-4 shadow-sm bg-white/60">
+              <div class="text-sm text-gray-600">Growth</div>
+              <div class="mt-2 text-2xl font-bold">3.12%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why section -->
+  <section id="why" class="py-16 sm:py-24 bg-white/60">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-10 md:grid-cols-2">
+      <div>
+        <h2 class="text-3xl font-bold">Why you need a portfolio</h2>
+        <p class="mt-4 text-gray-600">
+          Before a brand approaches you—whether via agency or direct—they want to see a professional, credible presence.
+          A polished portfolio helps you showcase your best work and secure high‑value deals.
+        </p>
+        <div class="mt-6 space-y-3 text-sm">
+          <div class="flex items-start gap-3"><span>✅</span><p>Professional first impression for clients.</p></div>
+          <div class="flex items-start gap-3"><span>✅</span><p>One link to share everywhere.</p></div>
+          <div class="flex items-start gap-3"><span>✅</span><p>Showcase brand collaborations and results.</p></div>
+          <div class="flex items-start gap-3"><span>✅</span><p>Boost credibility and stand out.</p></div>
+        </div>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70">
+          <div class="font-semibold">One Link Hub</div>
+          <p class="mt-2 text-sm text-gray-600">All platforms together—Instagram, TikTok, YouTube, Snapchat and more.</p>
+        </div>
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70">
+          <div class="font-semibold">Clear Metrics</div>
+          <p class="mt-2 text-sm text-gray-600">Reach, views, and engagement that highlight audience quality and performance.</p>
+        </div>
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70">
+          <div class="font-semibold">Proof of Work</div>
+          <p class="mt-2 text-sm text-gray-600">Showcase past partnerships, case studies, and testimonials to build trust.</p>
+        </div>
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70">
+          <div class="font-semibold">Built to Convert</div>
+          <p class="mt-2 text-sm text-gray-600">Clean, premium design that helps brands take action fast.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section id="highlight" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold">What we highlight in your portfolio</h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70">
+          <div class="font-semibold">Engagement Metrics</div>
+          <p class="mt-2 text-sm text-gray-600">Standout engagement that proves an active, responsive audience.</p>
+        </div>
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70">
+          <div class="font-semibold">Reach & Views</div>
+          <p class="mt-2 text-sm text-gray-600">How many followers see your content and how often it’s viewed.</p>
+        </div>
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70">
+          <div class="font-semibold">Collaboration History</div>
+          <p class="mt-2 text-sm text-gray-600">Partnerships, campaign performance, and results that build credibility.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo -->
+  <section id="demo" class="py-16 sm:py-24 bg-white/60">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid items-center gap-10 md:grid-cols-2">
+      <div class="rounded-3xl border bg-white p-6 shadow-sm">
+        <div class="aspect-video w-full rounded-2xl bg-gray-100 grid place-content-center text-sm text-gray-500">Drop demo image/video here</div>
+      </div>
+      <div>
+        <h3 class="text-2xl font-semibold">Think of it as your Digital CV + Social Hub</h3>
+        <p class="mt-3 text-gray-600">One portfolio that connects all your platforms—so fans and brands always find the right link.</p>
+        <div class="mt-6 flex gap-3 text-sm text-gray-600">
+          <span class="px-3 py-1 border rounded-full bg-white">Instagram</span>
+          <span class="px-3 py-1 border rounded-full bg-white">TikTok</span>
+          <span class="px-3 py-1 border rounded-full bg-white">YouTube</span>
+          <span class="px-3 py-1 border rounded-full bg-white">LinkedIn</span>
+          <span class="px-3 py-1 border rounded-full bg-white">Website</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Included -->
+  <section id="included" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold">What’s included in your portfolio service</h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70"><div class="font-semibold">Personal Bio Page</div><p class="mt-2 text-sm text-gray-600">Crisp about section with photos and your unique story.</p></div>
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70"><div class="font-semibold">Social Stats & Analytics</div><p class="mt-2 text-sm text-gray-600">Platform‑wise stats, reach, views, and engagement.</p></div>
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70"><div class="font-semibold">Brand Collaborations</div><p class="mt-2 text-sm text-gray-600">Carousel of case studies and partner logos.</p></div>
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70"><div class="font-semibold">Packages / Rate Card</div><p class="mt-2 text-sm text-gray-600">Clear, tiered pricing—PKR/GBP/USD supported.</p></div>
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70"><div class="font-semibold">Testimonials / Press</div><p class="mt-2 text-sm text-gray-600">Trust signals that convert browsers to buyers.</p></div>
+        <div class="rounded-2xl border p-6 shadow-sm bg-white/70"><div class="font-semibold">Contact & Links Hub</div><p class="mt-2 text-sm text-gray-600">All contact methods and links in one place.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-16 sm:py-24 bg-white/60">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold">Engagement & Testimonials</h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <div class="rounded-2xl border p-6 bg-white/70 shadow-sm">
+          <div class="text-yellow-500">★★★★★</div>
+          <p class="mt-3 text-sm leading-relaxed">“Brands take me more seriously after I got my portfolio.”</p>
+          <p class="mt-3 text-sm font-semibold">— Ayesha, Fashion Creator</p>
+        </div>
+        <div class="rounded-2xl border p-6 bg-white/70 shadow-sm">
+          <div class="text-yellow-500">★★★★★</div>
+          <p class="mt-3 text-sm leading-relaxed">“It’s like a website + social hub in one place.”</p>
+          <p class="mt-3 text-sm font-semibold">— Zain, Gaming Influencer</p>
+        </div>
+        <div class="rounded-2xl border p-6 bg-white/70 shadow-sm">
+          <div class="text-yellow-500">★★★★★</div>
+          <p class="mt-3 text-sm leading-relaxed">“This helped me land my first big brand collab within weeks!”</p>
+          <p class="mt-3 text-sm font-semibold">— Hira, Travel Vlogger</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold">How it works</h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-4">
+        <div class="relative rounded-2xl border p-6 bg-white/70">
+          <div class="absolute -top-3 left-6 rounded-full border bg-white px-3 py-1 text-xs font-semibold shadow">Step 1</div>
+          <h4 class="text-lg font-semibold">Book your service</h4>
+          <p class="mt-2 text-sm text-gray-600">Choose a package that fits your goals and audience size.</p>
+        </div>
+        <div class="relative rounded-2xl border p-6 bg-white/70">
+          <div class="absolute -top-3 left-6 rounded-full border bg-white px-3 py-1 text-xs font-semibold shadow">Step 2</div>
+          <h4 class="text-lg font-semibold">Share your info</h4>
+          <p class="mt-2 text-sm text-gray-600">Bio, photos, stats, collaborations, and links.</p>
+        </div>
+        <div class="relative rounded-2xl border p-6 bg-white/70">
+          <div class="absolute -top-3 left-6 rounded-full border bg-white px-3 py-1 text-xs font-semibold shadow">Step 3</div>
+          <h4 class="text-lg font-semibold">We design</h4>
+          <p class="mt-2 text-sm text-gray-600">Delivery within 3–5 business days.</p>
+        </div>
+        <div class="relative rounded-2xl border p-6 bg-white/70">
+          <div class="absolute -top-3 left-6 rounded-full border bg-white px-3 py-1 text-xs font-semibold shadow">Step 4</div>
+          <h4 class="text-lg font-semibold">Review & final delivery</h4>
+          <p class="mt-2 text-sm text-gray-600">Receive a PDF + an online page with a unique link.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-16 sm:py-24 bg-white/60">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold">FAQ</h2>
+      <div class="mt-6 divide-y rounded-2xl border bg-white/70">
+        <details class="group p-6">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-medium">How long does it take to get my portfolio?
+            <span class="text-sm text-gray-500 group-open:hidden">Open</span>
+            <span class="hidden text-sm text-gray-500 group-open:inline">Close</span>
+          </summary>
+          <p class="mt-2 text-sm text-gray-600">Once you share your details, delivery is typically within 3–5 business days.</p>
+        </details>
+        <details class="group p-6">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-medium">Can I update later?
+            <span class="text-sm text-gray-500 group-open:hidden">Open</span>
+            <span class="hidden text-sm text-gray-500 group-open:inline">Close</span>
+          </summary>
+          <p class="mt-2 text-sm text-gray-600">Yes, request updates anytime to keep stats and collaborations fresh.</p>
+        </details>
+        <details class="group p-6">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-medium">PDF or online?
+            <span class="text-sm text-gray-500 group-open:hidden">Open</span>
+            <span class="hidden text-sm text-gray-500 group-open:inline">Close</span>
+          </summary>
+          <p class="mt-2 text-sm text-gray-600">You get both: a shareable PDF and a hosted online link.</p>
+        </details>
+        <details class="group p-6">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-medium">Custom design?
+            <span class="text-sm text-gray-500 group-open:hidden">Open</span>
+            <span class="hidden text-sm text-gray-500 group-open:inline">Close</span>
+          </summary>
+          <p class="mt-2 text-sm text-gray-600">We craft a design tailored to your brand identity (not just a generic template).</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-10 md:grid-cols-2">
+      <div>
+        <h2 class="text-3xl font-bold">Your influence deserves a professional stage</h2>
+        <p class="mt-3 text-gray-600">Fill in the form and we’ll get back to you with next steps and a short checklist to build your portfolio.</p>
+        <div class="mt-6 grid gap-3 text-sm">
+          <div class="flex items-center gap-3"><span>✉️</span><span>hello@creatorport.example</span></div>
+          <div class="flex items-center gap-3"><span>📞</span><span>+92 300 0000000</span></div>
+        </div>
+      </div>
+
+      <form class="rounded-2xl border bg-white/70 p-6 shadow-sm">
+        <div class="grid gap-4">
+          <label class="text-sm font-medium">Name
+            <input class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="Your full name" />
+          </label>
+          <label class="text-sm font-medium">Email
+            <input type="email" class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="you@example.com" />
+          </label>
+          <label class="text-sm font-medium">Niche
+            <input class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="e.g., Fashion, Tech, Fitness" />
+          </label>
+          <label class="text-sm font-medium">Follower Tier
+            <select class="mt-1 w-full rounded-xl border px-3 py-2">
+              <option>10K</option><option>20K</option><option>50K</option><option>100K</option>
+              <option>150K</option><option>200K</option><option>350K</option><option>500K</option>
+            </select>
+          </label>
+          <label class="text-sm font-medium">Message
+            <textarea class="mt-1 w-full rounded-xl border px-3 py-2" rows="4" placeholder="Tell us what you need"></textarea>
+          </label>
+          <div class="flex items-center justify-between">
+            <div class="text-xs text-gray-500">We respond within 24h (Mon–Fri).</div>
+            <button type="submit" class="inline-flex items-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold shadow-sm bg-black text-white">
+              Start My Portfolio Now
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t bg-white/60">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-between gap-6 py-8 sm:flex-row">
+      <p class="text-sm">© <span id="year"></span> CreatorPort. All rights reserved.</p>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="#" class="hover:underline">Privacy</a>
+        <a href="#" class="hover:underline">Terms</a>
+        <a href="#" class="hover:underline">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
